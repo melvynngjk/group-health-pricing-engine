@@ -51,7 +51,7 @@ where $s_t$ is the SGS spot rate for term $t$.
 
 **Level gross premium**, paid at the start of each year (annuity-due):
 
-$$P = \frac{PV_{\text{claims}}\,(1 + \text{risk margin}) + F \cdot \ddot{a}}{\ddot{a}\,(1 - \text{commission} - \text{expense ratio} - \text{profit margin})}$$
+$$P = \frac{PV_{\text{claims}} \cdot (1 + \text{risk margin}) + F \cdot \ddot{a}}{\ddot{a} \cdot (1 - \text{commission} - \text{expense ratio} - \text{profit margin})}$$
 
 Percentage loadings are divided out because they are charged on the premium itself, not on claims.
 
