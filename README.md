@@ -180,7 +180,7 @@ Planned improvements:
 - WTW, [Double-digit medical cost increases projected to persist into 2026 in Singapore](https://www.wtwco.com/en-sg/news/2025/11/double-digit-medical-cost-increases-projected-to-persist-into-2026-and-beyond-in-singapore) (Global Medical Trends Survey 2026)
 - Aon, [Global Medical Trends Report 2026](https://www.aon.com/getmedia/cf38720c-1fa5-4ba7-b3fc-cb9a6034bdb7/Global-Medical-Trends-Report-2026.pdf)
 - MOH, [Consumer Price Indices (CPI) and Household Healthcare Expenditure](https://www.moh.gov.sg/others/resources-and-statistics/consumer-price-indices--cpi----household-healthcare-expenditure/)
-- MOH, [Waiting times for admissions at public hospitals](https://www.moh.gov.sg/newsroom/waiting-times-for-admissions-at-public-hospitals/) (average length of stay)
+- MOH, [Managing healthcare cost increases](https://www.moh.gov.sg/newsroom/managing-healthcare-cost-increases/) (parliamentary reply, 2 Nov 2020: average length of stay 6.9 days aged 65+ vs 3.9 days below 65, 2019 data)
 - SingStat, [Singapore residents by age group](https://tablebuilder.singstat.gov.sg/table/TS/M810011) (end-June 2024)
 - MAS, [SGS benchmark prices and yields](https://eservices.mas.gov.sg/statistics/fdanet/BenchmarkPricesAndYields.aspx)
 
